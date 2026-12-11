@@ -144,7 +144,7 @@ export type Job = {
 
 export const experience: Job[] = [
   {
-    role: 'Analista de Suporte Sênior',
+    role: 'Analista de ITOps Sênior',
     company: 'Contabilizei',
     period: 'jun. 2026 – hoje',
     place: 'Remoto',
@@ -154,7 +154,7 @@ export const experience: Job[] = [
     current: true,
   },
   {
-    role: 'Analista de TI Pleno',
+    role: 'Analista de Infraestrutura de TI Pleno',
     company: 'CRMBonus',
     period: 'set. 2025 – jun. 2026',
     place: 'Joinville, SC · Híbrido',
@@ -163,7 +163,7 @@ export const experience: Job[] = [
       'Responsável pela infraestrutura da unidade de Joinville, suporte N1 a N3 para Joinville, Porto Alegre e São Paulo, e projetos de migração.',
   },
   {
-    role: 'Técnico de Suporte TI Pleno',
+    role: 'Técnico de Suporte de TI Pleno',
     company: 'FIESC · Instituto SENAI de Inovação',
     period: 'jan. 2025 – ago. 2025',
     place: 'Joinville, SC',
@@ -171,7 +171,7 @@ export const experience: Job[] = [
     summary: 'Windows Server, Active Directory, monitoramento com Zabbix, CFTV e gestão de acessos.',
   },
   {
-    role: 'Técnico de Suporte TI Júnior',
+    role: 'Técnico de Suporte de TI Júnior',
     company: 'FIESC · SENAI',
     period: 'out. 2023 – dez. 2024',
     place: 'Joinville, SC',
