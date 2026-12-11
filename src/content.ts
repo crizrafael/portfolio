@@ -154,7 +154,7 @@ export const experience: Job[] = [
     current: true,
   },
   {
-    role: 'Analista de Infraestrutura de TI Pleno',
+    role: 'Analista de Field Service Pleno',
     company: 'CRMBonus',
     period: 'set. 2025 – jun. 2026',
     place: 'Joinville, SC · Híbrido',
